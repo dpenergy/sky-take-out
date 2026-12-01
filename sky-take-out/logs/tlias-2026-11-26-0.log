@@ -1,0 +1,141 @@
+2026-11-26 09:11:53 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 18068 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-11-26 09:11:53 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-11-26 09:11:53 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-11-26 09:11:53 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-11-26 09:11:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-26 09:11:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-26 09:11:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-11-26 09:11:54 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-11-26 09:11:54 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-26 09:11:54 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-11-26 09:11:54 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-26 09:11:54 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1333 ms
+2026-11-26 09:11:55 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-11-26 09:11:55 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-11-26 09:11:55 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.896 seconds (process running for 5.632)
+2026-11-26 09:11:55 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-26 09:11:55 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-26 09:12:05 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-26 09:12:05 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-11-26 09:12:05 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-11-26 09:12:05 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-11-26 09:12:06 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-11-26 09:12:10 [http-nio-8080-exec-2] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56562083 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:12:10.083Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:12:10 [http-nio-8080-exec-4] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56562083 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:12:10.083Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:12:16 [http-nio-8080-exec-5] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56568518 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:12:16.518Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:12:30 [http-nio-8080-exec-6] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56582939 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:12:30.939Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:13:43 [http-nio-8080-exec-9] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56655818 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:13:43.818Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:13:43 [http-nio-8080-exec-10] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56655818 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:13:43.818Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:13:48 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56660786 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:13:48.786Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:13:48 [http-nio-8080-exec-3] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56660787 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:13:48.787Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:13:57 [http-nio-8080-exec-2] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56669526 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:13:57.526Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:17:35 [http-nio-8080-exec-4] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56887378 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:17:35.378Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:17:35 [http-nio-8080-exec-5] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56887388 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:17:35.388Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:18:09 [http-nio-8080-exec-6] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56921362 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:18:09.362Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:18:09 [http-nio-8080-exec-8] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 56921373 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:18:09.373Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:19:54 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 57026845 milliseconds ago at 2026-11-25T09:29:28.000Z. Current time: 2026-11-26T01:19:54.845Z. Allowed clock skew: 0 milliseconds.
+2026-11-26 09:32:42 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-26 09:32:42 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-11-26 09:32:46 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 45224 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-11-26 09:32:46 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-11-26 09:32:46 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-11-26 09:32:47 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-11-26 09:32:47 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-26 09:32:47 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-26 09:32:47 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-11-26 09:32:47 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-11-26 09:32:47 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-26 09:32:47 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-11-26 09:32:47 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-26 09:32:47 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1211 ms
+2026-11-26 09:32:48 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-11-26 09:32:48 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-11-26 09:32:48 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.496 seconds (process running for 2.959)
+2026-11-26 09:32:48 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-26 09:32:48 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-26 09:32:52 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-26 09:32:52 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-11-26 09:32:52 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-11-26 09:32:53 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-令牌过期！
+2026-11-26 09:32:53 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-令牌过期！
+2026-11-26 09:33:03 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-26 09:33:03 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-11-26 09:33:03 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6433673f
+2026-11-26 09:33:03 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-11-26 09:33:03 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:03 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 09:33:05 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:05 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:06 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:06 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:09 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:09 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-修改管理员信息请求
+2026-11-26 09:33:09 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:09 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:20 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-26 09:33:21 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:21 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 09:33:22 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:24 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:24 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:25 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:25 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:28 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:28 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:28 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:28 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 09:33:30 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 09:33:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:11:10 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:11:10 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:11:10 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 11:11:10 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:27:09 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:27:09 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:27:09 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:27:09 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 11:27:34 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:27:34 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ShopController-修改店铺状态为：打样中
+2026-11-26 11:27:58 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-11-26 11:28:07 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-26 11:28:07 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:28:07 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 11:28:09 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:28:09 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-修改店铺状态为：营业中
+2026-11-26 11:28:10 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:28:10 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:28:12 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:28:12 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:28:47 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:28:47 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:37:03 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:37:03 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 11:38:29 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:38:29 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 11:49:08 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:49:08 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:49:14 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:49:14 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 11:49:15 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 11:49:15 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ShopController-修改店铺状态为：打样中
+2026-11-26 12:03:47 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 12:03:47 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 12:03:48 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 12:03:48 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 12:03:49 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 12:03:49 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 12:03:49 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 12:03:49 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 12:03:51 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 12:03:51 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-26 13:25:34 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h58s826ms110µs100ns).
+2026-11-26 13:57:07 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-26 13:57:07 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-26 13:57:09 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-11-26 13:57:10 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-11-26 13:57:22 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=31m47s816ms583µs600ns).
+2026-11-26 13:58:23 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-26 13:58:23 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-11-26 13:58:24 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-11-26 13:58:24 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

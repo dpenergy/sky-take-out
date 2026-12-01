@@ -1,0 +1,307 @@
+2026-11-28 09:32:45 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 22064 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-11-28 09:32:45 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-11-28 09:32:45 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-11-28 09:32:45 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-11-28 09:32:45 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-28 09:32:45 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-28 09:32:45 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-11-28 09:32:46 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-11-28 09:32:46 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-28 09:32:46 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-11-28 09:32:46 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-28 09:32:46 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1349 ms
+2026-11-28 09:32:47 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-11-28 09:32:47 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-11-28 09:32:47 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.873 seconds (process running for 3.859)
+2026-11-28 09:32:47 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-28 09:32:47 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-28 09:32:48 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-28 09:32:48 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-11-28 09:34:06 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 50156 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-11-28 09:34:06 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-11-28 09:34:06 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-11-28 09:34:06 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-11-28 09:34:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-11-28 09:34:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-11-28 09:34:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-11-28 09:34:07 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-11-28 09:34:07 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-11-28 09:34:07 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-11-28 09:34:07 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-28 09:34:07 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 944 ms
+2026-11-28 09:34:08 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-11-28 09:34:08 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-11-28 09:34:08 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.116 seconds (process running for 2.518)
+2026-11-28 09:34:08 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-11-28 09:34:08 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7750355a
+2026-11-28 09:35:07 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-11-28 09:35:08 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-28 09:35:14 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-28 09:35:14 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:35:14 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:35:16 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:35:16 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:35:33 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:35:33 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:35:43 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:35:43 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:35:45 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:35:45 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:36:49 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:36:49 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:36:49 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:36:49 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:37:09 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:09 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:37:09 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:09 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:37:24 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:24 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:37:36 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:36 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-新增分类请求
+2026-11-28 09:37:36 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:36 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:37:39 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:39 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:37:41 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:41 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:37:42 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:42 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:37:43 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:43 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:37:59 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:59 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:37:59 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:37:59 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:00 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:00 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:38:05 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:05 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:38:05 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:05 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:09 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:09 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:38:09 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:09 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:09 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:09 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:38:10 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:10 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 09:38:14 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:14 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-删除id=18分类请求
+2026-11-28 09:38:14 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:14 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:31 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:31 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-新增分类请求
+2026-11-28 09:38:31 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:31 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:35 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:35 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:35 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:35 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:40 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:40 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:51 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:51 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:54 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:54 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:38:55 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:38:55 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:00 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:00 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:10 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:10 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:12 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:12 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:12 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:12 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:15 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:15 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:16 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:16 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:39:18 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:18 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:39:19 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:19 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:21 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:21 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:23 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:23 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:27 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:27 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:27 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:27 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:30 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:30 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:32 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:32 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:34 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:34 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:39:34 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:39:34 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:40:16 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:16 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:40:16 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:16 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:40:21 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:21 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:40:21 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:21 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:40:22 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:22 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:40:24 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:24 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:40:25 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:25 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:40:26 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:26 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:40:27 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:27 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 09:40:30 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:40:30 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:48:18 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:48:18 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:48:18 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:48:18 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:48:18 [http-nio-8080-exec-6] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:48:39 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:48:39 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:48:39 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:48:39 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:48:39 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:51:37 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:51:37 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:51:37 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:51:37 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:51:37 [http-nio-8080-exec-5] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:51:42 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:51:42 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:51:42 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:51:42 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:51:42 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:52:37 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:52:37 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:52:37 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:52:37 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:52:37 [http-nio-8080-exec-3] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:54:21 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:54:21 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:54:21 [http-nio-8080-exec-4] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:54:33 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:54:33 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:54:33 [http-nio-8080-exec-6] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:54:38 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:54:38 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:54:38 [http-nio-8080-exec-8] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:55:42 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:55:42 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:55:42 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:55:42 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:55:42 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:55:51 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:55:51 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:55:51 [http-nio-8080-exec-9] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:56:04 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:56:04 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:56:04 [http-nio-8080-exec-2] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:56:04 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:56:04 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:56:09 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:56:09 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:56:09 [http-nio-8080-exec-3] ERROR com.wudd.handler.GlobalExceptionHandler-
+### Error querying database.  Cause: java.lang.NumberFormatException: For input string: "undefined"
+### Cause: java.lang.NumberFormatException: For input string: "undefined"
+2026-11-28 09:57:56 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:57:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:57:56 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:57:56 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:58:46 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:58:46 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:58:46 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:58:46 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:58:51 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:58:51 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:58:51 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:58:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:29 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:29 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:29 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:29 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-11-28 09:59:42 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:42 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:44 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:44 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:47 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:47 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:47 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:47 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:49 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:49 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:50 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:50 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 09:59:53 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 09:59:53 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:09 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:09 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 10:00:11 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:11 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-11-28 10:00:13 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:13 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:14 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:14 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 10:00:14 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:14 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:15 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:15 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 10:00:15 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:15 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:16 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:16 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 10:00:17 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:17 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:31 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:31 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:00:47 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:00:47 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:02:44 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:02:44 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 10:02:52 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:02:52 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:02:53 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:02:53 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:02:54 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:02:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-11-28 10:03:36 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-11-28 10:03:36 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-11-28 10:04:14 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-28 10:04:14 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-11-28 10:04:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-11-28 10:04:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

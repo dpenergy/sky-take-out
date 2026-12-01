@@ -1,8 +1,9 @@
 spring:
+  profiles:
+    active: dev
   application:
     name: server
     # 配置LOG_PATH属性，方便使用相对路径（使用时用${LOG_PATH}调用即可）
-
 
   # 详解项配置
   # 交给SpringBoot自动配置使用
@@ -12,6 +13,13 @@ spring:
     username: ${sky.datasource.username}
     password: ${sky.datasource.password}
     driver-class-name: ${sky.datasource.driver-class-name}
+
+  data:
+    redis:
+      password: ${sky.redis.password}
+      host: ${sky.redis.host}
+      port: ${sky.redis.port}
+      database: ${sky.redis.database}
 
 # 启动knife4j增强UI
 knife4j:

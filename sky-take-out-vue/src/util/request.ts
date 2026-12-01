@@ -39,7 +39,9 @@ request.interceptors.response.use(
             const msg = error.response.data?.message || '请重新登录'
             ElMessage.error(msg)
             localStorage.removeItem('admi') // 移除本地存储的Token信息
+            
             // 跳转到登录界面
+            console.log('跳转到登录界面')
             router.push('/login')
         }
 

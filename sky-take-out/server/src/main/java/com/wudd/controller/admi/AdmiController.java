@@ -1,4 +1,4 @@
-package com.wudd.controller;
+package com.wudd.controller.admi;
 
 import com.wudd.service.AdmiService;
 import dto.AdmiSearchInfo;
@@ -18,7 +18,7 @@ import org.springframework.web.bind.annotation.*;
 @Tag(name = "管理员相关")
 public class AdmiController {
     @Autowired
-    AdmiService admiService;
+    private AdmiService admiService;
 
     @Operation(summary = "管理员登录")
     @PostMapping("/login")

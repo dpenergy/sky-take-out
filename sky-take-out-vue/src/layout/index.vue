@@ -1,12 +1,14 @@
 <script setup lang="ts">
-import {ref} from 'vue'
+import {ref,onMounted} from 'vue'
 import { Back } from '@element-plus/icons-vue'
 import { ElMessageBox,ElMessage } from 'element-plus'
 import router from '@/router'
 import { useRoute } from 'vue-router'
+import { changeStatusApi, getStatusApi } from '@/api/shop'
 
 const status = ref('primary')
 const promotion = ref('营业中')
+const shopStatus = ref(1)
 const name = ref(localStorage.getItem('name'))
 const route = useRoute()
 
@@ -14,9 +16,11 @@ const change = () => {
     if(status.value == 'primary') {
         status.value = 'warning'
         promotion.value = '已下班'
+        changeStatus(0)
     } else {
         status.value = 'primary'
         promotion.value = '营业中'
+        changeStatus(1)
     }
 }
 
@@ -41,6 +45,45 @@ const exit = () => {
       router.push('/login')
     })
 }
+
+const getStatus = async () => {
+    const res = await getStatusApi()
+    if(res) {
+        if(res.code) {
+            // 需要频繁获取，成功不用提示，失败需要提示
+            shopStatus.value = res.data
+            if(shopStatus.value) {
+                status.value = 'primary'
+                promotion.value = '营业中'
+            } else {
+                status.value = 'warning'
+                promotion.value = '已下班'
+            }
+        } else {
+            ElMessage.error(res.msg)
+        }
+    } else {
+        ElMessage.error('获取店铺营业状态异常！请联系管理员！')
+    }
+}
+const changeStatus = async (status:number) => {
+    const res = await changeStatusApi(status)
+    if(res) {
+        if(res.code) {
+            ElMessage.success(res.msg)
+        } else {
+            ElMessage.error(res.msg)
+        }
+    } else {
+        ElMessage.error('获取店铺营业状态异常！请联系管理员！')
+    }
+}
+
+
+
+onMounted(() => {
+  getStatus()  
+})
 
 </script>
 <template>

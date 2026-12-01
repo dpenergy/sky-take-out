@@ -3,6 +3,10 @@ package com.wudd.interceptor;
 import com.wudd.util.JwtUtils;
 import com.wudd.util.ThreadLocalUtils;
 import io.jsonwebtoken.Claims;
+import io.jsonwebtoken.ExpiredJwtException;
+import io.jsonwebtoken.MalformedJwtException;
+import io.jsonwebtoken.UnsupportedJwtException;
+import io.jsonwebtoken.security.SignatureException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.extern.slf4j.Slf4j;
@@ -31,11 +35,26 @@ public class TokenInterceptor implements HandlerInterceptor { // 实现接口
         }
 
         // 2. 校验有效性（由于需要记录登录状态所以我们先解析）
-        Claims claims = JwtUtils.parseToken(token);
-        if (claims == null) {
-            // token可能被串改或者token过期了
-            log.info("token校验失败，token过期或者被篡改");
-            writeUnauthorizedResponse(response,"登录过期！");
+        // 如果出现问题不回返回null会直接抛出异常，所以我们要手动try-catch
+        Claims claims = null;
+        try {
+            claims = JwtUtils.parseToken(token);
+        } catch (ExpiredJwtException e) {
+            log.info("令牌过期！");
+            writeUnauthorizedResponse(response,"登录过期！请重新登录！");
+            return false;
+        } catch (SignatureException e) {
+            log.info("令牌标签异常！");
+            writeUnauthorizedResponse(response,"登录失效！请重新登录！");
+            return false;
+        } catch (MalformedJwtException | UnsupportedJwtException | IllegalArgumentException e) {
+            log.info("令牌格式异常！");
+            writeUnauthorizedResponse(response,"登录失效！请重新登录！");
+            return false;
+        } catch (Exception e) {
+            log.info("令牌校验异常");
+            e.printStackTrace();
+            writeUnauthorizedResponse(response,"请重新登录");
             return false;
         }
 

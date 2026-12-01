@@ -59,8 +59,8 @@
 2026-11-15 15:05:06 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 15:05:06 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 3 ms
 2026-11-15 15:05:07 [http-nio-8080-exec-4] INFO  org.springdoc.api.AbstractOpenApiResource-Init duration for springdoc-openapi is: 178 ms
-2026-11-15 15:05:56 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:05:56 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 15:05:56 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:05:56 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 15:05:56 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 15:05:57 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1164bab
 2026-11-15 15:05:57 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
@@ -104,7 +104,7 @@ java.sql.SQLSyntaxErrorException: Table 'wudd.admi' doesn't exist
 	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
 	at jdk.proxy2/jdk.proxy2.$Proxy83.queryByUsername(Unknown Source)
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:21)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -192,8 +192,8 @@ java.sql.SQLSyntaxErrorException: Table 'wudd.admi' doesn't exist
 2026-11-15 15:11:42 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 15:11:42 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
 2026-11-15 15:11:42 [http-nio-8080-exec-1] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver-Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
-2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123455)
+2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123455)
 2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4286f926
 2026-11-15 15:12:17 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
@@ -237,7 +237,7 @@ java.sql.SQLSyntaxErrorException: Table 'wudd.admi' doesn't exist
 	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)
 	at jdk.proxy2/jdk.proxy2.$Proxy83.queryByUsername(Unknown Source)
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:21)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -304,15 +304,15 @@ java.sql.SQLSyntaxErrorException: Table 'wudd.admi' doesn't exist
 2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
-2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123455)
+2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123455)
 2026-11-15 15:13:55 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 15:13:56 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5d57849
 2026-11-15 15:13:56 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
 2026-11-15 15:13:56 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet]-Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: com.wudd.exception.UsernameException: 该用户不存在] with root cause
 com.wudd.exception.UsernameException: 该用户不存在
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:25)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -358,12 +358,12 @@ com.wudd.exception.UsernameException: 该用户不存在
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
-2026-11-15 15:14:17 [http-nio-8080-exec-5] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:14:17 [http-nio-8080-exec-5] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 15:14:17 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:14:17 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 15:14:17 [http-nio-8080-exec-5] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet]-Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: com.wudd.exception.UsernameException: 该用户不存在] with root cause
 com.wudd.exception.UsernameException: 该用户不存在
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:25)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -410,12 +410,12 @@ com.wudd.exception.UsernameException: 该用户不存在
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
 2026-11-15 15:14:26 [http-nio-8080-exec-9] INFO  org.springdoc.api.AbstractOpenApiResource-Init duration for springdoc-openapi is: 160 ms
-2026-11-15 15:14:28 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:14:28 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 15:14:28 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:14:28 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 15:14:28 [http-nio-8080-exec-8] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet]-Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: com.wudd.exception.UsernameException: 该用户不存在] with root cause
 com.wudd.exception.UsernameException: 该用户不存在
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:25)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -482,17 +482,17 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 15:15:17 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 15:15:17 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 15:15:17 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
-2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@475aa4fe
 2026-11-15 15:15:18 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-15 15:15:28 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:15:28 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=13456)
+2026-11-15 15:15:28 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:15:28 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=13456)
 2026-11-15 15:15:28 [http-nio-8080-exec-3] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet]-Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: com.wudd.exception.PasswordException: 密码错误] with root cause
 com.wudd.exception.PasswordException: 密码错误
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:32)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -538,12 +538,12 @@ com.wudd.exception.PasswordException: 密码错误
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)
 	at java.base/java.lang.Thread.run(Thread.java:1583)
-2026-11-15 15:15:40 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:15:40 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wu1dd, password=123456)
+2026-11-15 15:15:40 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:15:40 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wu1dd, password=123456)
 2026-11-15 15:15:40 [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet]-Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: com.wudd.exception.UsernameException: 该用户不存在] with root cause
 com.wudd.exception.UsernameException: 该用户不存在
 	at com.wudd.service.impl.AdmiServiceImpl.login(AdmiServiceImpl.java:25)
-	at com.wudd.controller.AdmiController.login(AdmiController.java:26)
+	at com.wudd.controller.admi.AdmiController.login(AdmiController.java:26)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
@@ -610,16 +610,16 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
-2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 15:26:08 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 15:26:09 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41c3f717
 2026-11-15 15:26:09 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-15 15:26:13 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:26:13 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=w1udd, password=123456)
+2026-11-15 15:26:13 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:26:13 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=w1udd, password=123456)
 2026-11-15 15:26:13 [http-nio-8080-exec-2] ERROR com.wudd.handler.GlobalExceptionHandler-该用户不存在
-2026-11-15 15:26:19 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 15:26:19 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=1123456)
+2026-11-15 15:26:19 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 15:26:19 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=1123456)
 2026-11-15 15:26:19 [http-nio-8080-exec-3] ERROR com.wudd.handler.GlobalExceptionHandler-密码错误
 2026-11-15 15:26:32 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
 2026-11-15 15:26:32 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
@@ -666,8 +666,8 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 22:37:47 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 22:37:47 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
 2026-11-15 22:37:47 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
-2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2a7a87f6
 2026-11-15 22:37:54 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
@@ -676,14 +676,14 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 22:38:52 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-15 22:39:00 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
 2026-11-15 22:39:00 [http-nio-8080-exec-5] INFO  com.wudd.controller.HelloController-hello
-2026-11-15 22:39:26 [http-nio-8080-exec-7] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:39:26 [http-nio-8080-exec-7] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wud2d, password=123456)
+2026-11-15 22:39:26 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:39:26 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wud2d, password=123456)
 2026-11-15 22:39:26 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-该用户不存在
-2026-11-15 22:39:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:39:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=12456)
+2026-11-15 22:39:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:39:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=12456)
 2026-11-15 22:39:30 [http-nio-8080-exec-6] ERROR com.wudd.handler.GlobalExceptionHandler-密码错误
-2026-11-15 22:39:34 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:39:34 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 22:39:34 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:39:34 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 22:39:39 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
 2026-11-15 22:39:39 [http-nio-8080-exec-10] INFO  com.wudd.controller.HelloController-hello
 2026-11-15 22:39:51 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
@@ -707,8 +707,8 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
-2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 22:52:03 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 22:52:04 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3dabdc38
 2026-11-15 22:52:04 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
@@ -733,8 +733,8 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
-2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6c6997c1
 2026-11-15 22:52:22 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
@@ -759,8 +759,8 @@ com.wudd.exception.UsernameException: 该用户不存在
 2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
-2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-15 22:53:48 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-15 22:53:49 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-15 22:53:49 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2f123be6
 2026-11-15 22:53:49 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.

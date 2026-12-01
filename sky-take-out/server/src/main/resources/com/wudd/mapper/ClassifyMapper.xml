@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wudd.mapper.ClassifyMapper">
+    <update id="editClassify">
+        update classify
+        <set>
+            <if test="name != null and name !=''"> name = #{name}, </if>
+            <if test="status != null ">status = #{status},</if>
+            <if test="type != null and type != 0">type = #{type},</if>
+            <if test="updateTime != null ">update_time = #{updateTime}</if>
+        </set>
+        where id = #{id}
+    </update>
+
+    <select id="queryClassifyList" resultType="entity.Classify">
+        select * from classify
+        <where>
+            <if test="name != null and name != ''">name like concat('%',#{name},'%')</if>
+            <if test="type != null and type != 0">and type = #{type}</if>
+        </where>
+        limit #{start},#{pageSize}
+    </select>
+
+    <select id="queryTotalCounts" resultType="int">
+        select count(*) from classify
+        <where>
+            <if test="name != null and name != ''">name like concat('%',#{name},'%')</if>
+            <if test="type != null and type != 0">and type = #{type}</if>
+        </where>
+    </select>
+</mapper>

@@ -104,8 +104,8 @@
 2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
-2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-16 22:25:24 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-16 22:25:28 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-
 ### Error querying database.  Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
@@ -113,12 +113,12 @@
 ### The error may involve com.wudd.mapper.AdmiMapper.queryByUsername
 ### The error occurred while executing a query
 ### Cause: org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection
-2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@14d39f06
 2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.AdmiController:login(loginInfo=LoginInfo(username=wudd, password=123456)) 耗时230ms
+2026-11-16 22:26:02 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=wudd, password=123456)) 耗时230ms
 2026-11-16 22:26:06 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-16 22:26:06 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-16 22:26:06 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
@@ -156,12 +156,12 @@
 2026-11-16 22:30:34 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
 2026-11-16 22:30:34 [http-nio-8080-exec-1] INFO  com.wudd.controller.HelloController-hello
 2026-11-16 22:30:34 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.HelloController:hello() 耗时0ms
-2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@720499f8
 2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.AdmiController:login(loginInfo=LoginInfo(username=wudd, password=123456)) 耗时402ms
+2026-11-16 22:30:58 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=wudd, password=123456)) 耗时402ms
 2026-11-16 22:32:21 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
 2026-11-16 22:32:21 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
 2026-11-16 22:32:21 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
@@ -183,27 +183,27 @@
 2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
 2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
-2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-16 22:32:27 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-16 22:32:28 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e8e06f1
 2026-11-16 22:32:28 [http-nio-8080-exec-6] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-16 22:32:28 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时316ms
+2026-11-16 22:32:28 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时316ms
 2026-11-16 22:37:04 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-16 22:37:05 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-16 22:37:05 [http-nio-8080-exec-2] INFO  org.springdoc.api.AbstractOpenApiResource-Init duration for springdoc-openapi is: 130 ms
-2026-11-16 22:37:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:37:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wud1d, password=123456)
+2026-11-16 22:37:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:37:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wud1d, password=123456)
 2026-11-16 22:37:51 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-该用户不存在
-2026-11-16 22:37:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:37:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=1213456)
+2026-11-16 22:37:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:37:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=1213456)
 2026-11-16 22:37:56 [http-nio-8080-exec-10] ERROR com.wudd.handler.GlobalExceptionHandler-密码错误
-2026-11-16 22:37:59 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:37:59 [http-nio-8080-exec-8] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wu1dd, password=1213456)
+2026-11-16 22:37:59 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:37:59 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wu1dd, password=1213456)
 2026-11-16 22:37:59 [http-nio-8080-exec-8] ERROR com.wudd.handler.GlobalExceptionHandler-该用户不存在
-2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
-2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时3ms
+2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:38:04 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时3ms
 2026-11-16 22:38:12 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-JWT expired 18550 milliseconds ago at 2026-11-16T14:37:54.000Z. Current time: 2026-11-16T14:38:12.550Z. Allowed clock skew: 0 milliseconds.
 2026-11-16 22:48:51 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
 2026-11-16 22:48:51 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
@@ -258,12 +258,12 @@
 2026-11-16 22:53:40 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
 2026-11-16 22:53:40 [http-nio-8080-exec-10] INFO  org.springdoc.api.AbstractOpenApiResource-Init duration for springdoc-openapi is: 199 ms
 2026-11-16 22:53:54 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
-2026-11-16 22:54:00 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-登录请求
-2026-11-16 22:54:00 [http-nio-8080-exec-2] INFO  com.wudd.controller.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
+2026-11-16 22:54:00 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-11-16 22:54:00 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-loginInfo=LoginInfo(username=wudd, password=123456)
 2026-11-16 22:54:00 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
 2026-11-16 22:54:01 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@347cf770
 2026-11-16 22:54:01 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
-2026-11-16 22:54:01 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时361ms
+2026-11-16 22:54:01 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(LoginInfo(username=wudd, password=123456)) 耗时361ms
 2026-11-16 22:54:15 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
 2026-11-16 22:54:15 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.HelloController:delete(wudd, 1) 耗时0ms
 2026-11-16 22:54:44 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete

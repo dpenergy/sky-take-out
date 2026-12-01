@@ -4,3 +4,8 @@ sky:
     username: root
     password: mysql088wway
     driver-class-name: com.mysql.cj.jdbc.Driver
+  redis:
+    host: localhost
+    port: 6379
+    password: redis088wway
+    database: 1
