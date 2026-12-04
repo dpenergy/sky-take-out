@@ -1,6 +1,8 @@
 package com.wudd.util;
 
 public class ThreadLocalUtils {
+    private ThreadLocalUtils() {}
+
     private static ThreadLocal<String> nameThreadLocal = new ThreadLocal<>();
     private static ThreadLocal<String> idThreadLocal = new ThreadLocal<>();
 

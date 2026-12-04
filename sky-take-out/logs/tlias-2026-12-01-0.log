@@ -1,0 +1,231 @@
+2026-12-01 14:29:52 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 11364 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 14:29:52 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 14:29:52 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 14:29:52 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 14:29:52 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 14:29:52 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 14:29:52 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 14:29:53 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 14:29:53 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:29:53 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 14:29:53 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 14:29:53 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1181 ms
+2026-12-01 14:29:54 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:29:54 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-01 14:29:54 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.6 seconds (process running for 3.128)
+2026-12-01 14:29:54 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 14:29:54 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 14:32:08 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01 14:32:08 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-01 14:32:08 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-12-01 14:32:08 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 14:32:08 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-01 14:32:09 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ca84461
+2026-12-01 14:32:09 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-01 14:32:10 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 14:32:10 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:10 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 14:32:12 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:12 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:32:13 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:13 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-01 14:32:15 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:15 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:32:15 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:15 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-01 14:32:16 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:16 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-01 14:32:17 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:17 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:32:17 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:17 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-01 14:32:18 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:18 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-01 14:32:18 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:32:18 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:32:33 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-12-01 14:32:34 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-12-01 14:32:34 [http-nio-8080-exec-10] INFO  org.springdoc.api.AbstractOpenApiResource-Init duration for springdoc-openapi is: 238 ms
+2026-12-01 14:33:10 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 14:34:27 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:34:27 [http-nio-8080-exec-7] ERROR com.wudd.handler.GlobalExceptionHandler-No static resource amdi/shop/status for request '/amdi/shop/status'.
+2026-12-01 14:35:02 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:35:02 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 14:40:24 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 34800 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 14:40:24 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 14:40:24 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 14:40:24 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 14:40:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 14:40:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 14:40:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 14:40:25 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 14:40:25 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:40:25 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 14:40:25 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 14:40:25 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 947 ms
+2026-12-01 14:40:26 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:40:26 [main] WARN  o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext-Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-12-01 14:40:26 [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger-
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-01 14:40:26 [main] ERROR o.s.b.diagnostics.LoggingFailureAnalysisReporter-
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-12-01 14:40:43 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01 14:40:43 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-01 14:40:43 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-01 14:40:43 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-01 14:40:48 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 46680 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 14:40:48 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 14:40:48 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 14:40:48 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 14:40:48 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 14:40:48 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 14:40:48 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 14:40:49 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 14:40:49 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:40:49 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 14:40:49 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 14:40:49 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 899 ms
+2026-12-01 14:40:50 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 14:40:50 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-01 14:40:50 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.045 seconds (process running for 2.45)
+2026-12-01 14:40:50 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 14:40:50 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:40:59 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:40:59 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f9bda0c
+2026-12-01 14:40:59 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-01 14:41:02 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 14:41:02 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 14:41:07 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01 14:41:07 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-01 14:41:07 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-01 14:41:07 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-01 15:14:00 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 18488 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 15:14:00 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:14:00 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 15:14:00 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:14:01 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:14:01 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:14:01 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:14:01 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 15:14:01 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 15:14:01 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 15:14:01 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 15:14:01 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 982 ms
+2026-12-01 15:14:02 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 15:14:02 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-01 15:14:02 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.236 seconds (process running for 2.651)
+2026-12-01 15:14:02 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:14:02 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:14:13 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01 15:14:13 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-01 15:14:13 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-12-01 15:14:13 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-Content-Type 'text/plain;charset=UTF-8' is not supported
+2026-12-01 15:18:17 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 15:18:17 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-01 15:18:17 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@39398c4b
+2026-12-01 15:18:17 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-01 15:18:17 [http-nio-8080-exec-2] ERROR com.wudd.handler.GlobalExceptionHandler-该用户不存在
+2026-12-01 15:18:35 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 15:53:11 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 15:56:53 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01 15:56:53 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-01 15:56:53 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-01 15:56:53 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-01 15:56:56 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 43796 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 15:56:56 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:56:56 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 15:56:56 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:56:56 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:56:56 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:56:56 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:56:57 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 15:56:57 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 15:56:57 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 15:56:57 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 15:56:57 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 918 ms
+2026-12-01 15:56:58 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 15:56:58 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-01 15:56:58 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.13 seconds (process running for 2.529)
+2026-12-01 15:56:58 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:56:58 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@11e434ed
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-01 15:57:22 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=admi, password=123456, token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJza3ktdGFrZS1vdXQtc2V2ZXIiLCJzdWIiOiIxIiwiaWF0IjoxNzk2MTExODQyLCJleHAiOjE3OTYxOTgyNDIsIm5hbWUiOiLnvo7kuL3lpbPlrakifQ.ZQfjov1Ke_ToB4XSdDUyoo5InEy7PYnrUoIN7yBeEUs, name=美丽女孩)) 耗时337ms
+2026-12-01 16:05:30 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01 16:05:30 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-01 16:05:30 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-01 16:05:30 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-01 16:06:31 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 46928 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-01 16:06:31 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 16:06:31 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-01 16:06:32 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 16:06:32 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 16:06:32 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 16:06:32 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 16:06:32 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-01 16:06:32 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-01 16:06:32 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-01 16:06:32 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-01 16:06:33 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1046 ms
+2026-12-01 16:06:33 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-01 16:06:33 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-01 16:06:33 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.315 seconds (process running for 2.819)
+2026-12-01 16:06:33 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 16:06:33 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 16:22:08 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01 16:22:08 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-01 16:22:08 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 3 ms
+2026-12-01 16:22:08 [http-nio-8080-exec-1] ERROR com.wudd.handler.GlobalExceptionHandler-Content-Type 'application/x-www-form-urlencoded;charset=UTF-8' is not supported
+2026-12-01 16:41:39 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 16:41:39 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@9535d47
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-01 16:41:39 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时662ms
+2026-12-01 16:41:39 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时671ms
+2026-12-01 16:41:40 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-12-01 16:41:40 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-用户未登录
+2026-12-01 16:41:45 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 16:41:45 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=admi, password=123456, token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJza3ktdGFrZS1vdXQtc2V2ZXIiLCJzdWIiOiIxIiwiaWF0IjoxNzk2MTE0NTA1LCJleHAiOjE3OTYyMDA5MDUsIm5hbWUiOiLnvo7kuL3lpbPlrakifQ.vC6vQyjX7h6ibKK216AOs1rzjhnMuwbfx2ssCu_Rr7E, name=美丽女孩)) 耗时18ms
+2026-12-01 16:43:31 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 16:43:31 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 16:43:31 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-01 16:43:56 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 16:43:56 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 16:43:56 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-01 16:59:03 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-01 16:59:03 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=admi, password=123456, token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJza3ktdGFrZS1vdXQtc2V2ZXIiLCJzdWIiOiIxIiwiaWF0IjoxNzk2MTE1NTQzLCJleHAiOjE3OTYyMDE5NDMsIm5hbWUiOiLnvo7kuL3lpbPlrakifQ.ybIk1UkcEHZcJhBszq1yW9ZFjj3ElVW0hy-HmkwszsA, name=美丽女孩)) 耗时3ms
+2026-12-01 17:00:49 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-01 17:00:49 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-01 17:00:49 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-01 17:00:51 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-01 17:00:51 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-01 17:00:51 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-01 17:00:51 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

@@ -24,7 +24,7 @@ public interface ClassifyMapper {
     void deleteById(Integer id);
 
     // 动态SQL有数据就修改数据对应的项
-    void editClassify(Classify classify);
+    void updateClassify(Classify classify);
 
     // 条件是动态的，所以要动态条件查询
     List<Classify> queryClassifyList(ClassifySearchInfo searchInfo);

@@ -1,0 +1,150 @@
+2026-12-01 14:34:24 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 32916 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 14:34:24 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 14:34:24 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 14:34:24 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 14:34:25 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 14:34:25 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 14:34:25 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 14:34:26 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.518 seconds (process running for 3.67)
+2026-12-01 14:34:26 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 14:34:26 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 14:34:59 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 27728 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 14:34:59 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 14:34:59 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 14:34:59 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 14:34:59 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 14:34:59 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 14:34:59 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-01 14:35:01 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.677 seconds (process running for 3.664)
+2026-12-01 14:35:01 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 14:35:01 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:10:36 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 6652 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:10:36 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:10:36 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:10:37 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:10:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:10:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:10:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:10:39 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.848 seconds (process running for 3.901)
+2026-12-01 15:10:39 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:10:39 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:14:10 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 20524 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:14:10 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:14:10 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:14:11 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:14:11 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:14:11 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:14:11 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:14:12 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.543 seconds (process running for 3.469)
+2026-12-01 15:14:12 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:14:12 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:18:13 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 49248 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:18:13 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:18:13 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:18:14 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:18:14 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:18:14 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:18:14 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:18:16 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.586 seconds (process running for 3.537)
+2026-12-01 15:18:16 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:18:16 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:18:32 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 38104 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:18:32 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:18:32 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:18:33 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:18:33 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:18:33 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:18:33 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:18:35 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.708 seconds (process running for 3.682)
+2026-12-01 15:18:35 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:18:35 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:53:07 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 9232 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:53:07 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:53:07 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:53:08 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:53:08 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:53:08 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:53:08 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:53:10 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 3.059 seconds (process running for 4.065)
+2026-12-01 15:53:10 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:53:10 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:53:33 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 22492 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:53:33 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:53:33 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:53:34 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:53:34 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:53:34 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:53:34 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:53:36 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.868 seconds (process running for 3.885)
+2026-12-01 15:53:36 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:53:36 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:57:08 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 48012 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:57:08 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:57:08 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:57:08 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:57:09 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:57:09 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:57:09 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:57:11 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.964 seconds (process running for 4.028)
+2026-12-01 15:57:11 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:57:11 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 15:57:18 [main] INFO  com.wudd.HttpClientTest-Starting HttpClientTest using Java 21.0.12 with PID 5548 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 15:57:18 [main] DEBUG com.wudd.HttpClientTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 15:57:18 [main] INFO  com.wudd.HttpClientTest-The following 1 profile is active: "dev"
+2026-12-01 15:57:19 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 15:57:19 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 15:57:19 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 15:57:19 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 15:57:21 [main] INFO  com.wudd.HttpClientTest-Started HttpClientTest in 2.898 seconds (process running for 3.922)
+2026-12-01 15:57:21 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 15:57:21 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 16:22:04 [main] INFO  com.wudd.HttpClientUtilsTest-Starting HttpClientUtilsTest using Java 21.0.12 with PID 20180 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 16:22:04 [main] DEBUG com.wudd.HttpClientUtilsTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 16:22:04 [main] INFO  com.wudd.HttpClientUtilsTest-The following 1 profile is active: "dev"
+2026-12-01 16:22:05 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 16:22:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 16:22:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 16:22:05 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 16:22:07 [main] INFO  com.wudd.HttpClientUtilsTest-Started HttpClientUtilsTest in 3.086 seconds (process running for 4.161)
+2026-12-01 16:22:07 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 16:22:07 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 16:43:28 [main] INFO  com.wudd.HttpClientUtilsTest-Starting HttpClientUtilsTest using Java 21.0.12 with PID 4332 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 16:43:28 [main] DEBUG com.wudd.HttpClientUtilsTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 16:43:28 [main] INFO  com.wudd.HttpClientUtilsTest-The following 1 profile is active: "dev"
+2026-12-01 16:43:28 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 16:43:29 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 16:43:29 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 16:43:29 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 16:43:30 [main] INFO  com.wudd.HttpClientUtilsTest-Started HttpClientUtilsTest in 2.755 seconds (process running for 3.824)
+2026-12-01 16:43:30 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 16:43:30 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 16:43:53 [main] INFO  com.wudd.HttpClientUtilsTest-Starting HttpClientUtilsTest using Java 21.0.12 with PID 52064 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 16:43:53 [main] DEBUG com.wudd.HttpClientUtilsTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 16:43:53 [main] INFO  com.wudd.HttpClientUtilsTest-The following 1 profile is active: "dev"
+2026-12-01 16:43:54 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 16:43:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 16:43:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 16:43:54 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 16:43:56 [main] INFO  com.wudd.HttpClientUtilsTest-Started HttpClientUtilsTest in 2.536 seconds (process running for 3.463)
+2026-12-01 16:43:56 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 16:43:56 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 16:58:59 [main] INFO  com.wudd.HttpClientUtilsTest-Starting HttpClientUtilsTest using Java 21.0.12 with PID 50712 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 16:58:59 [main] DEBUG com.wudd.HttpClientUtilsTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 16:58:59 [main] INFO  com.wudd.HttpClientUtilsTest-The following 1 profile is active: "dev"
+2026-12-01 16:58:59 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 16:59:00 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 16:59:00 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 16:59:00 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 7 ms. Found 0 Redis repository interfaces.
+2026-12-01 16:59:02 [main] INFO  com.wudd.HttpClientUtilsTest-Started HttpClientUtilsTest in 3.073 seconds (process running for 4.056)
+2026-12-01 16:59:02 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 16:59:02 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-01 17:00:45 [main] INFO  com.wudd.HttpClientUtilsTest-Starting HttpClientUtilsTest using Java 21.0.12 with PID 24692 (started by wudd in D:\15_sky_take_out\sky-take-out\server)
+2026-12-01 17:00:45 [main] DEBUG com.wudd.HttpClientUtilsTest-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-01 17:00:45 [main] INFO  com.wudd.HttpClientUtilsTest-The following 1 profile is active: "dev"
+2026-12-01 17:00:46 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-01 17:00:46 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01 17:00:46 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01 17:00:46 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 6 ms. Found 0 Redis repository interfaces.
+2026-12-01 17:00:48 [main] INFO  com.wudd.HttpClientUtilsTest-Started HttpClientUtilsTest in 3.028 seconds (process running for 3.959)
+2026-12-01 17:00:48 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-01 17:00:48 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'

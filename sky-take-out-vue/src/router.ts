@@ -7,7 +7,7 @@ import Workbench from '@/views/workbench/index.vue'
 import Data from '@/views/data/index.vue'
 import Order from '@/views/order/index.vue'
 import Setmeal from '@/views/setmeal/index.vue'
-import Dish from '@/views/data/index.vue'
+import Dish from '@/views/dish/index.vue'
 import Classify from '@/views/classify/index.vue'
 import Admi from '@/views/admi/index.vue'
 

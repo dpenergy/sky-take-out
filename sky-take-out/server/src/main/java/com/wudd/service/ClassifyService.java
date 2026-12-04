@@ -9,7 +9,7 @@ public interface ClassifyService {
 
     Result deleteClassify(Integer id);
 
-    Result editClassify(Classify classify);
+    Result updateClassify(Classify classify);
 
     Result queryClassifyList(ClassifySearchInfo searchInfo);
 }

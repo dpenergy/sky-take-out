@@ -16,6 +16,8 @@ public class JwtUtils {
     private static final long EXPIRATION_MS = 24 * 3600_000L;// Token 有效期：1小时（毫秒）
 
 
+    private JwtUtils() {}
+
     // ==================== 生成 Token ====================
     /**
      * @param id 用户ID

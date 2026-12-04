@@ -59,9 +59,9 @@ public class AdmiController {
 
     @PutMapping
     @Operation(summary = "修改管理员的信息")
-    public Result editAdmi(@RequestBody Admi admi) {
+    public Result updateAdmi(@RequestBody Admi admi) {
         // 后期多表关联，并且有并发操作，所以不能简单的先删后增，老实写动态SQL来实现
         log.info("修改管理员信息请求");
-        return admiService.editAdmi(admi);
+        return admiService.updateAdmi(admi);
     }
 }

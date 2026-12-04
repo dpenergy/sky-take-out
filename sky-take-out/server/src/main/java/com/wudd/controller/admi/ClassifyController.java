@@ -35,9 +35,9 @@ public class ClassifyController {
 
     @PutMapping
     @Operation(summary = "修改分类信息")
-    public Result editClassify(@RequestBody Classify classify) {
+    public Result updateClassify(@RequestBody Classify classify) {
         log.info("修改分类信息请求");
-        return classifyService.editClassify(classify);
+        return classifyService.updateClassify(classify);
     }
 
 

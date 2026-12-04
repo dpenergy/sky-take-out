@@ -42,7 +42,7 @@ public class ClassifyServiceImpl implements ClassifyService {
     }
 
     @Override
-    public Result editClassify(Classify classify) {
+    public Result updateClassify(Classify classify) {
         // 并发操作，网络延迟，以及伪造请求，可能导致前端展示的数据和真实的数据不一样，所以要写兜底判断
         Classify theClassify = classifyMapper.queryById(classify.getId());
         if(theClassify == null) {
@@ -56,7 +56,7 @@ public class ClassifyServiceImpl implements ClassifyService {
         }
 
         classify.setUpdateTime(LocalDateTime.now());
-        classifyMapper.editClassify(classify);
+        classifyMapper.updateClassify(classify);
 
         return Result.success("已保存修改",null);
     }

@@ -34,5 +34,5 @@ public interface AdmiMapper {
     void deleteById(Integer id);
 
 
-    void editAdmi(Admi admi);
+    void updateAdmi(Admi admi);
 }

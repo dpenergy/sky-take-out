@@ -90,8 +90,8 @@ public class AdmiServiceImpl implements AdmiService {
     }
 
     @Override
-    public Result editAdmi(Admi admi) {
-        admiMapper.editAdmi(admi);
+    public Result updateAdmi(Admi admi) {
+        admiMapper.updateAdmi(admi);
 
         return Result.success("已保存修改",null);
     }

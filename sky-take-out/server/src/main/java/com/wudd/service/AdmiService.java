@@ -16,5 +16,5 @@ public interface AdmiService {
 
     Result deleteAdmi(Integer id);
 
-    Result editAdmi(Admi admi);
+    Result updateAdmi(Admi admi);
 }
