@@ -1,0 +1,208 @@
+2026-12-06 10:10:06 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 16376 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-06 10:10:06 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-06 10:10:06 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-06 10:10:06 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-06 10:10:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-06 10:10:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-06 10:10:06 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-06 10:10:07 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-06 10:10:07 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-06 10:10:07 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-06 10:10:07 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06 10:10:07 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1482 ms
+2026-12-06 10:10:08 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-06 10:10:08 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 10:10:08 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 3.102 seconds (process running for 4.109)
+2026-12-06 10:10:08 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-06 10:10:08 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b2cdd9a
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-06 10:10:35 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=admi, password=123456, token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJza3ktdGFrZS1vdXQtc2V2ZXIiLCJzdWIiOiIxIiwiaWF0IjoxNzk2NTIzMDM1LCJleHAiOjE3OTY2MDk0MzUsIm5hbWUiOiLnvo7kuL3lpbPlrakifQ.N0hOGDbh27ELYDc1HoQ6_Ua1tBQ8cIEaNKNih6m5jBs, name=美丽女孩)) 耗时483ms
+2026-12-06 10:10:36 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-登录请求
+2026-12-06 10:10:36 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:login(loginInfo=LoginInfo(username=admi, password=123456, token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJza3ktdGFrZS1vdXQtc2V2ZXIiLCJzdWIiOiIxIiwiaWF0IjoxNzk2NTIzMDM2LCJleHAiOjE3OTY2MDk0MzYsIm5hbWUiOiLnvo7kuL3lpbPlrakifQ.PIo142rILESwVVnGLahh4R9ENa3IXAjzydY617x0ZiM, name=美丽女孩)) 耗时2ms
+2026-12-06 10:10:36 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:36 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-06 10:10:37 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时460ms
+2026-12-06 10:10:38 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:38 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:10:38 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时24ms
+2026-12-06 10:10:39 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:39 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:10:39 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时51ms
+2026-12-06 10:10:40 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:40 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:10:40 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时18ms
+2026-12-06 10:10:42 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:42 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:10:42 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-06 10:10:43 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:43 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:10:43 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-06 10:10:43 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:43 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:10:43 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时3ms
+2026-12-06 10:10:43 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:43 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:10:43 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-06 10:10:44 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:44 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:10:44 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-06 10:10:44 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:44 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:10:44 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-06 10:10:45 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:45 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:10:45 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时6ms
+2026-12-06 10:10:46 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:46 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:10:46 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:10:48 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:10:48 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-12-06 10:10:48 [http-nio-8080-exec-3] ERROR com.wudd.handler.GlobalExceptionHandler-Invalid bound statement (not found): com.wudd.mapper.ClassifyMapper.updateClassify
+2026-12-06 10:13:34 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06 10:13:34 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-06 10:13:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-06 10:13:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-06 10:13:36 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 46288 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-06 10:13:36 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-06 10:13:36 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-06 10:13:37 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-06 10:13:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-06 10:13:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-06 10:13:37 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-06 10:13:37 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-06 10:13:37 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-06 10:13:37 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-06 10:13:37 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06 10:13:37 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1043 ms
+2026-12-06 10:13:38 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-06 10:13:38 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 10:13:38 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.301 seconds (process running for 2.766)
+2026-12-06 10:13:38 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-06 10:13:38 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 2 ms
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:13:44 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-06 10:13:45 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e321fc8
+2026-12-06 10:13:45 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-06 10:13:45 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时289ms
+2026-12-06 10:13:46 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:46 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-12-06 10:13:46 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:updateClassify(classify=Classify(id=4, name=缤纷小食, type=1, status=0, createTime=2026-11-26T10:47:11, updateTime=2026-12-06T10:13:46.624301900)) 耗时16ms
+2026-12-06 10:13:48 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:48 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-12-06 10:13:48 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:updateClassify(classify=Classify(id=7, name=饮品, type=1, status=0, createTime=2026-11-26T10:47:11, updateTime=2026-12-06T10:13:48.604213500)) 耗时12ms
+2026-12-06 10:13:50 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:50 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-12-06 10:13:50 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:updateClassify(classify=Classify(id=6, name=披萨, type=1, status=0, createTime=2026-11-26T10:47:11, updateTime=2026-12-06T10:13:50.490635100)) 耗时15ms
+2026-12-06 10:13:51 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:51 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ClassifyController-修改分类信息请求
+2026-12-06 10:13:52 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:updateClassify(classify=Classify(id=5, name=汉堡, type=1, status=0, createTime=2026-11-26T10:47:11, updateTime=2026-12-06T10:13:51.996427700)) 耗时9ms
+2026-12-06 10:13:53 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:53 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:13:53 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时14ms
+2026-12-06 10:13:56 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:56 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-06 10:13:56 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=5, name=野果奶茶, status=1, price=8.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-06T10:13:56.051170700)) 耗时18ms
+2026-12-06 10:13:56 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:56 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-06 10:13:56 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=4, name=爆珠奶茶, status=1, price=8.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-06T10:13:56.551489600)) 耗时7ms
+2026-12-06 10:13:57 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:57 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-06 10:13:57 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=7, name=紫葡萄乌龙, status=1, price=13.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-06T10:13:57.436504800)) 耗时6ms
+2026-12-06 10:13:58 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:13:58 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-06 10:13:58 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=6, name=红豆奶茶, status=1, price=8.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-06T10:13:58.949642200)) 耗时13ms
+2026-12-06 10:14:01 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:01 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:01 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=10, start=20)) 耗时4ms
+2026-12-06 10:14:03 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:03 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:03 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=10, start=10)) 耗时4ms
+2026-12-06 10:14:04 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:04 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:14:04 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-06 10:14:05 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:05 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:05 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时5ms
+2026-12-06 10:14:06 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:06 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:06 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=2, start=10)) 耗时4ms
+2026-12-06 10:14:07 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:07 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:07 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时4ms
+2026-12-06 10:14:08 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:08 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-修改管理员信息请求
+2026-12-06 10:14:08 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:updateAdmi(admi=Admi(id=8, username=fennv, password=123456, name=愤怒, birthday=2007-05-04, status=1, phoneNumber=54321678910, entryDate=2026-11-22, updateTime=2026-11-22T10:46:11)) 耗时7ms
+2026-12-06 10:14:08 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:08 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:08 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时2ms
+2026-12-06 10:14:09 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:09 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.AdmiController-修改管理员信息请求
+2026-12-06 10:14:09 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:updateAdmi(admi=Admi(id=8, username=fennv, password=123456, name=愤怒, birthday=2007-05-04, status=0, phoneNumber=54321678910, entryDate=2026-11-22, updateTime=2026-11-22T10:46:11)) 耗时23ms
+2026-12-06 10:14:09 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:09 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:09 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时4ms
+2026-12-06 10:14:10 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:10 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:14:10 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:14:11 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:11 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:11 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-06 10:14:16 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:16 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:16 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-06 10:14:17 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:17 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:14:17 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-06 10:14:17 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:17 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-06 10:14:17 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时2ms
+2026-12-06 10:14:18 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:18 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:14:18 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:14:18 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:18 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:18 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-06 10:14:23 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:23 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:23 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:14:30 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:30 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:30 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-06 10:14:31 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:14:31 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:14:31 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:15:07 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:15:07 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-06 10:15:07 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-06 10:15:54 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:15:54 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:15:54 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:16:02 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:16:02 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:16:02 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-06 10:16:24 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:16:24 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:16:24 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-06 10:16:27 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:16:27 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:16:27 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时9ms
+2026-12-06 10:16:30 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:16:30 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:16:30 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-06 10:17:03 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-06 10:17:03 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-06 10:17:03 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-06 10:20:29 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-06 10:20:29 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-06 10:20:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-06 10:20:29 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

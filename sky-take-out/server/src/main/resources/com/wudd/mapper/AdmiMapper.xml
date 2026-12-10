@@ -3,7 +3,7 @@
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.wudd.mapper.AdmiMapper">
-    <update id="editAdmi">
+    <update id="updateAdmi">
         update admi 
         <set>
             <if test="name != null and name !=''"> name=#{name}, </if>
