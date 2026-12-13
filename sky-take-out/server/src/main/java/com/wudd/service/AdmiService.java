@@ -1,20 +1,17 @@
 package com.wudd.service;
 
-import dto.AdmiSearchInfo;
-import dto.LoginInfo;
-import dto.Result;
+import dto.*;
 import entity.Admi;
 
 public interface AdmiService {
-    Result login(LoginInfo loginInfo);
+    LoginInfo login(LoginInfo loginInfo);
 
-    //Result queryAdmiList(String searchName);
+    CommonSearchResult<Admi> queryAdmiList(AdmiSearchInfo admiSearchInfo);
 
-    Result queryAdmiList(AdmiSearchInfo admiSearchInfo);
+    // 这里本来是void就可以了，如果需要添加Spring Cache缓存，就可以将admi对象返回
+    void addAdmi(Admi admi);
 
-    Result addAdmi(Admi admi);
+    void deleteAdmi(Integer id);
 
-    Result deleteAdmi(Integer id);
-
-    Result updateAdmi(Admi admi);
+    void updateAdmi(Admi admi);
 }

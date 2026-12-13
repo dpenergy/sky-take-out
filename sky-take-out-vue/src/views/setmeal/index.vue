@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {ref,onMounted} from 'vue'
 import type { Setmeal, SetmealSearchInfo } from '@/types/setmeal'
-import {type TableColumnCtx , type FormInstance, ElMessage} from 'element-plus'
+import {type TableColumnCtx , type FormInstance, ElMessage, ElMessageBox} from 'element-plus'
 import { addSetmealApi, deleteSetmealApi, editSetmealApi, querySetmealListApi } from '@/api/setmeal'
 import type { Result } from '@/types/common'
 
@@ -23,7 +23,7 @@ const search = async () => {
     if(res) {
         if(res.code) {
             total.value = res.data.total
-            setmealList.value = res.data.setmealList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
+            setmealList.value = res.data.resultList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
         } else {
             ElMessage.error(res.msg)
         }
@@ -66,14 +66,27 @@ const edit = (setmeal:Setmeal) => {
 }
 const change = async (setmeal:Setmeal) => {
     theSetmeal.value = JSON.parse(JSON.stringify(setmeal))
-    setmeal.status = setmeal.status ? 0 : 1
+    theSetmeal.value.status = setmeal.status ? 0 : 1
     const res = await editSetmealApi(theSetmeal.value)
     handleResult(res,'套餐状态修改按钮异常，请联系管理员')
+    search()
 }
 const deleteSetmeal = async (id:number) => {
-    const res = await deleteSetmealApi(id)
-    handleResult(res,'删除套餐操作异常')
-    search()
+     ElMessageBox.confirm(
+    '您确删除'+theSetmeal.value.name+'吗?',
+    '提示',
+    {
+      confirmButtonText: '确定',
+      cancelButtonText: '取消',
+      type: 'primary',
+    }
+  )
+    .then(async () => {
+         const res = await deleteSetmealApi(id)
+        handleResult(res,'删除菜品操作异常')
+        search()
+    })
+   
     showDialog.value = false
 }
 
@@ -96,7 +109,7 @@ const theSetmeal = ref<Setmeal>({id:-1,name:'',price:0,status:1,createTime:'',up
 const rules = ref({
   name: [
     { required: true, message: '套餐名称为必填项', trigger: 'blur' },
-    { pattern: /^.{1,10}$/, message: '长度必须在1-10之间', trigger: 'blur' },
+    { pattern: /^.{1,50}$/, message: '长度必须在1-10之间', trigger: 'blur' },
   ],
   price: [
     { required: true, message: '价格为必填项', trigger: 'blur' },

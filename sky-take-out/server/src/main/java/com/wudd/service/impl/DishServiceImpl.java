@@ -1,12 +1,17 @@
 package com.wudd.service.impl;
 
+import com.wudd.exception.normal.DuplicateException;
+import com.wudd.exception.normal.InexistenceException;
 import com.wudd.mapper.DishMapper;
 import com.wudd.service.DishService;
+import dto.CommonSearchResult;
 import dto.DishSearchInfo;
-import dto.DishSearchResult;
-import dto.Result;
 import entity.Dish;
+import org.apache.ibatis.annotations.CacheNamespace;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.CachePut;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
@@ -18,18 +23,10 @@ public class DishServiceImpl implements DishService {
     private DishMapper dishMapper;
 
     @Override
-    public Result queryDishList(DishSearchInfo dishSearchInfo) {
-        dishSearchInfo.setStart((dishSearchInfo.getCurrentPage()-1) * dishSearchInfo.getPageSize());
-        List<Dish> dishList = dishMapper.queryDishList(dishSearchInfo);
-
-        int total = dishMapper.queryTotalCounts(dishSearchInfo);
-        return Result.success(new DishSearchResult(dishList,total));
-    }
-
-    @Override
-    public Result addDish(Dish dish) {
+    //@CachePut(cacheNames = "Dish",key="#dish.id")
+    public Dish addDish(Dish dish) {
         if(null != dishMapper.queryDishByName(dish.getName())) {
-            return Result.error("该菜品名称已被使用，换一个试试",null);
+            throw new DuplicateException("该菜品名称已被使用，换一个试试");
         }
 
         dish.setCreateTime(LocalDateTime.now());
@@ -37,39 +34,46 @@ public class DishServiceImpl implements DishService {
 
         dishMapper.addDish(dish);
 
-        return Result.success("成功添加新菜品："+dish.getName(),null);
+        return dish;
     }
 
     @Override
-    public Result deleteDish(Integer id) {
+    //@CacheEvict(cacheNames = "Dish",key="#id") // 删除指定id的缓存键
+    public void deleteDish(Integer id) {
         Dish dish = dishMapper.queryDishById(id);
         if(null == dish) {
-            return Result.error("该用菜品已经被删除",null);
+            throw new InexistenceException("该用菜品已经被删除");
         }
 
         dishMapper.deleteDishById(id);
-
-        return Result.success("已删除菜品："+dish.getName(),null);
     }
 
     @Override
-    public Result updateDish(Dish dish) {
+    //@CacheEvict(cacheNames = "Dish",allEntries = true) // 删除所有Dish的相关缓存键
+    public void updateDish(Dish dish) {
         Dish theDish = dishMapper.queryDishById(dish.getId());
         if(theDish == null) {
-            return Result.error("该菜品已被删除",null);
+            throw new InexistenceException("该菜品已被删除");
         }
 
         if(!dish.getName().isEmpty()) { // 菜品名非空
             // 修改了菜品名，并且新菜品名已经存在
             if(!theDish.getName().equals(dish.getName()) && null != dishMapper.queryDishByName(dish.getName())) {
-                return Result.error("该菜品名称已被使用，请换一个试试",null);
+                throw new DuplicateException("该菜品名称已被使用，请换一个试试");
             }
         }
 
         dish.setUpdateTime(LocalDateTime.now());
 
         dishMapper.updateDish(dish);
+    }
 
-        return Result.success("已经保存修改",null);
+    @Override
+    public CommonSearchResult<Dish> queryDishList(DishSearchInfo dishSearchInfo) {
+        dishSearchInfo.setStart((dishSearchInfo.getCurrentPage()-1) * dishSearchInfo.getPageSize());
+        List<Dish> dishList = dishMapper.queryDishList(dishSearchInfo);
+
+        int total = dishMapper.queryTotalCounts(dishSearchInfo);
+        return new CommonSearchResult<>(dishList,total);
     }
 }

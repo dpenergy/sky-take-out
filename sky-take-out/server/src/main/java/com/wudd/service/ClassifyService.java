@@ -1,15 +1,15 @@
 package com.wudd.service;
 
 import dto.ClassifySearchInfo;
-import dto.Result;
+import dto.CommonSearchResult;
 import entity.Classify;
 
 public interface ClassifyService {
-    Result addClassify(Classify classify);
+    void addClassify(Classify classify);
 
-    Result deleteClassify(Integer id);
+    void deleteClassify(Integer id);
 
-    Result updateClassify(Classify classify);
+    void updateClassify(Classify classify);
 
-    Result queryClassifyList(ClassifySearchInfo searchInfo);
+    CommonSearchResult<Classify> queryClassifyList(ClassifySearchInfo searchInfo);
 }

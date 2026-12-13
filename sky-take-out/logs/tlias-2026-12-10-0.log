@@ -46,3 +46,626 @@
 2026-12-10 15:25:27 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
 2026-12-10 15:25:27 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
 2026-12-10 15:25:27 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 15:29:53 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:29:53 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 15:29:53 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 15:29:57 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:29:57 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 15:29:57 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-10 15:30:08 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:30:08 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 15:30:08 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 15:32:08 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:32:08 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 15:32:08 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-10 15:32:08 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:32:08 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-10 15:32:08 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 15:32:08 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:32:08 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-10 15:32:08 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时7ms
+2026-12-10 15:59:03 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 15:59:03 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 15:59:03 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时4ms
+2026-12-10 16:02:31 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:02:31 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:02:31 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:08:00 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:08:00 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:08:00 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:08:00 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:08:00 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时2ms
+2026-12-10 16:08:00 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-10 16:11:34 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:11:34 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:11:34 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:11:34 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:11:34 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:11:34 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:13:07 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:13:07 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:13:07 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:13:07 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:13:07 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:13:07 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:13:28 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:13:28 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:13:28 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:13:28 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:13:28 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:13:28 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-10 16:32:16 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-10 16:32:16 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-10 16:32:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-10 16:32:16 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-10 16:32:23 [main] INFO  com.wudd.ServerApplication-Starting ServerApplication using Java 21.0.12 with PID 31372 (D:\15_sky_take_out\sky-take-out\server\target\classes started by wudd in D:\15_sky_take_out\sky-take-out)
+2026-12-10 16:32:23 [main] DEBUG com.wudd.ServerApplication-Running with Spring Boot v4.0.9, Spring v7.0.10
+2026-12-10 16:32:23 [main] INFO  com.wudd.ServerApplication-The following 1 profile is active: "dev"
+2026-12-10 16:32:23 [background-preinit] INFO  org.hibernate.validator.internal.util.Version-HV000001: Hibernate Validator 9.0.2.Final
+2026-12-10 16:32:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-10 16:32:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-10 16:32:24 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate-Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-10 16:32:24 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-10 16:32:24 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-10 16:32:24 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-10 16:32:24 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-10 16:32:24 [main] INFO  o.s.b.w.c.servlet.WebApplicationContextInitializer-Root WebApplicationContext: initialization completed in 1270 ms
+2026-12-10 16:32:25 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-10 16:32:25 [main] INFO  org.springframework.boot.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-10 16:32:25 [main] INFO  com.wudd.ServerApplication-Started ServerApplication in 2.796 seconds (process running for 3.352)
+2026-12-10 16:32:25 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-10 16:32:25 [main] WARN  org.springdoc.core.events.SpringDocAppInitializer-SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-10 16:32:30 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时410ms
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@13f9a8bc
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-10 16:32:30 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时488ms
+2026-12-10 16:32:34 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:32:34 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:32:34 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时8ms
+2026-12-10 16:32:35 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:32:35 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:32:35 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 16:34:03 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:03 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:03 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:03 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:34:03 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:34:03 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:34:12 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:12 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:34:12 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=1, price=20.0, createTime=2026-12-10T16:34:12.498610300, updateTime=2026-12-10T16:34:12.498610300)) 耗时11ms
+2026-12-10 16:34:12 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:12 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:12 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:34:14 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:14 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:34:14 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=1, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:34:14.369327100)) 耗时13ms
+2026-12-10 16:34:14 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:14 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:34:14 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=0, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:34:14.908223500)) 耗时9ms
+2026-12-10 16:34:15 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:15 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:34:15 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=1, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:34:15.460741)) 耗时14ms
+2026-12-10 16:34:15 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:15 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:34:15 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=0, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:34:15.868860100)) 耗时6ms
+2026-12-10 16:34:31 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:31 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:34:31 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐, status=1, price=1.0, createTime=2026-12-10T16:34:31.157443700, updateTime=2026-12-10T16:34:31.157443700)) 耗时12ms
+2026-12-10 16:34:31 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:31 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:31 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:34:36 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:36 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:34:36 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐1, status=1, price=1.0, createTime=2026-12-10T16:34:36.575053400, updateTime=2026-12-10T16:34:36.575053400)) 耗时14ms
+2026-12-10 16:34:36 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:36 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:36 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:34:42 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:42 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-删除套餐请求
+2026-12-10 16:34:43 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:deleteSetmeal(id=5) 耗时16ms
+2026-12-10 16:34:43 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:43 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:43 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:34:44 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:44 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:44 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:34:56 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:56 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:34:56 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐1, status=1, price=1.0, createTime=null, updateTime=null)) 耗时2ms
+2026-12-10 16:34:56 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:34:56 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:34:56 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:36:12 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:36:12 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:36:12 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:36:12 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:36:12 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:36:12 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时10ms
+2026-12-10 16:37:18 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:18 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:18 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:37:18 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:37:18 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:37:18 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:37:39 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:39 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:37:39 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:37:39 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:39 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:37:39 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时2ms
+2026-12-10 16:37:41 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:41 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:37:41 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:41 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:37:41 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:37:41 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:37:43 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:43 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:37:43 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:37:43 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:37:43 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:37:43 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:38:05 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:05 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:05 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:05 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:38:05 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时1ms
+2026-12-10 16:38:05 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:38:15 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:15 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:15 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:38:15 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:15 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:38:15 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:38:25 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:25 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:25 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:38:25 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:25 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:38:25 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时4ms
+2026-12-10 16:38:33 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:33 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:33 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:38:33 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:33 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:38:33 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:38:37 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:37 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:37 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:37 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:38:37 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时1ms
+2026-12-10 16:38:37 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:38:47 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:47 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:38:47 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐2, status=1, price=0.0, createTime=2026-12-10T16:38:47.261543800, updateTime=2026-12-10T16:38:47.261543800)) 耗时8ms
+2026-12-10 16:38:47 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:38:47 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:38:47 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:39:00 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:00 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:39:00 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐3, status=1, price=3.0, createTime=2026-12-10T16:39:00.056411400, updateTime=2026-12-10T16:39:00.056411400)) 耗时7ms
+2026-12-10 16:39:00 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:00 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:00 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:39:06 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:06 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:39:06 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐4, status=1, price=6.0, createTime=2026-12-10T16:39:06.590691800, updateTime=2026-12-10T16:39:06.590691800)) 耗时14ms
+2026-12-10 16:39:06 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:06 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:06 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:39:13 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:13 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:39:13 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=测试套餐5, status=1, price=9.0, createTime=2026-12-10T16:39:13.632431600, updateTime=2026-12-10T16:39:13.632431600)) 耗时9ms
+2026-12-10 16:39:13 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:13 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:13 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:39:15 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:15 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:15 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=5, start=0)) 耗时4ms
+2026-12-10 16:39:17 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:17 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:17 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时0ms
+2026-12-10 16:39:19 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:19 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:19 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=5, start=0)) 耗时3ms
+2026-12-10 16:39:21 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:21 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:21 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时3ms
+2026-12-10 16:39:23 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:23 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:23 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=5, start=0)) 耗时2ms
+2026-12-10 16:39:23 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:23 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:23 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时4ms
+2026-12-10 16:39:25 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:25 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:25 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=1, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:39:25.365989600)) 耗时7ms
+2026-12-10 16:39:26 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:26 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:26 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=1, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:39:26.134458300)) 耗时5ms
+2026-12-10 16:39:27 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:27 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:27 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=1, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:27.260660400)) 耗时40ms
+2026-12-10 16:39:27 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:27 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:27 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=1, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:39:27.555429500)) 耗时8ms
+2026-12-10 16:39:28 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:28 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:28 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=0, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:28.140715500)) 耗时7ms
+2026-12-10 16:39:31 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:31 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:31 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=1, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:39:31.255115500)) 耗时4ms
+2026-12-10 16:39:31 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:31 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:31 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时4ms
+2026-12-10 16:39:34 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:34 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:34 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=1, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:34.448413400)) 耗时7ms
+2026-12-10 16:39:34 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:34 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:34 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时5ms
+2026-12-10 16:39:35 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:35 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:35 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=1, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:39:35.297367100)) 耗时12ms
+2026-12-10 16:39:35 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:35 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:35 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=1, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:39:35.625272800)) 耗时40ms
+2026-12-10 16:39:36 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:36 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:36 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=1, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:39:36.220187600)) 耗时8ms
+2026-12-10 16:39:37 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:37 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:37 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=1, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:37.242533500)) 耗时7ms
+2026-12-10 16:39:37 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:37 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:37 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=0, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:39:37.567891500)) 耗时8ms
+2026-12-10 16:39:37 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:37 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:37 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=0, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:39:37.880523500)) 耗时12ms
+2026-12-10 16:39:38 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:38 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:38 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=0, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:39:38.666855900)) 耗时19ms
+2026-12-10 16:39:39 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:39 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:39 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=0, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:39.052244400)) 耗时7ms
+2026-12-10 16:39:45 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:45 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:39:45 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=？？？, status=1, price=1.0, createTime=2026-12-10T16:39:45.171151400, updateTime=2026-12-10T16:39:45.171151400)) 耗时12ms
+2026-12-10 16:39:45 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:45 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:45 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时4ms
+2026-12-10 16:39:49 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:49 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:49 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=0, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:39:49.256631700)) 耗时7ms
+2026-12-10 16:39:49 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:49 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:49 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=0, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:39:49.652769)) 耗时6ms
+2026-12-10 16:39:49 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:49 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:49 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=0, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:39:49.991879100)) 耗时11ms
+2026-12-10 16:39:50 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:50 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:39:50 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=0, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:39:50.350781800)) 耗时7ms
+2026-12-10 16:39:55 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:55 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:39:55 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=？？, status=1, price=0.0, createTime=2026-12-10T16:39:55.227776600, updateTime=2026-12-10T16:39:55.227776600)) 耗时6ms
+2026-12-10 16:39:55 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:39:55 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:39:55 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时2ms
+2026-12-10 16:40:02 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:02 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:02 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时2ms
+2026-12-10 16:40:03 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:03 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:03 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时3ms
+2026-12-10 16:40:09 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:09 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:09 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时2ms
+2026-12-10 16:40:10 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:10 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:10 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时2ms
+2026-12-10 16:40:14 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:14 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:14 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=5, start=0)) 耗时3ms
+2026-12-10 16:40:16 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:16 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:16 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时3ms
+2026-12-10 16:40:17 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:17 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:17 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时3ms
+2026-12-10 16:40:19 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:19 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:19 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时6ms
+2026-12-10 16:40:20 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:20 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:20 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时5ms
+2026-12-10 16:40:20 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:20 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:20 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时3ms
+2026-12-10 16:40:21 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:21 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:21 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=0, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:40:21.937867500)) 耗时6ms
+2026-12-10 16:40:22 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:22 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:22 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=0, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:40:22.399728200)) 耗时9ms
+2026-12-10 16:40:22 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:22 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:22 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=0, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:40:22.843052500)) 耗时22ms
+2026-12-10 16:40:23 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:23 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:23 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=0, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:40:23.236625500)) 耗时8ms
+2026-12-10 16:40:25 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:25 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:25 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时1ms
+2026-12-10 16:40:27 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:27 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:27 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=7, name=测试套餐2, status=0, price=0.0, createTime=2026-12-10T16:38:47, updateTime=2026-12-10T16:40:27.149415800)) 耗时10ms
+2026-12-10 16:40:27 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:27 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:27 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=8, name=测试套餐3, status=0, price=3.0, createTime=2026-12-10T16:39, updateTime=2026-12-10T16:40:27.553780500)) 耗时8ms
+2026-12-10 16:40:27 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:27 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:27 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=0, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:40:27.930728100)) 耗时9ms
+2026-12-10 16:40:28 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:28 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:40:28 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=0, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:40:28.247490900)) 耗时8ms
+2026-12-10 16:40:31 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:31 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:40:31 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时4ms
+2026-12-10 16:40:45 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:45 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:40:45 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:40:47 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:47 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-10 16:40:47 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=1, name=冰可乐, status=1, price=5.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-10T16:40:47.303744500)) 耗时6ms
+2026-12-10 16:40:48 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:48 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:40:48 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:40:50 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:50 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-10 16:40:50 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=1, name=冰可乐, status=1, price=5.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-10T16:40:50.327478500)) 耗时10ms
+2026-12-10 16:40:52 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:40:52 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:40:52 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时1ms
+2026-12-10 16:43:47 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:43:47 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:43:47 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:43:57 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:43:57 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:43:57 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=0, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:43:57.260593)) 耗时7ms
+2026-12-10 16:45:09 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:45:09 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:45:09 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:45:24 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:45:24 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:45:24 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=0, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:45:24.615525600)) 耗时58ms
+2026-12-10 16:46:22 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:22 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:46:22 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:46:22 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:22 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:46:22 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:46:41 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:41 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:46:41 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 16:46:41 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:41 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:46:41 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:46:43 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:43 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:46:43 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:46:43 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:43 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:46:43 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:46:47 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:47 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:46:47 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=4, name=秋季套餐（香辣鸡肉卷+雪碧/可乐+鸡米花+炸鸡腿）, status=1, price=20.0, createTime=2026-12-10T16:34:12, updateTime=2026-12-10T16:46:47.354192900)) 耗时11ms
+2026-12-10 16:46:47 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:46:47 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:46:47 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:47:15 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:15 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:15 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:15 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ShopController-查询店铺状态
+2026-12-10 16:47:15 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ShopController:queryStatus() 耗时0ms
+2026-12-10 16:47:15 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 16:47:18 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:18 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:47:18 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=9, name=测试套餐4, status=1, price=6.0, createTime=2026-12-10T16:39:06, updateTime=2026-12-10T16:47:18.790453)) 耗时9ms
+2026-12-10 16:47:18 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:18 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:18 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:47:19 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:19 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:19 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:21 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:21 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:47:21 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=10, name=测试套餐5, status=1, price=9.0, createTime=2026-12-10T16:39:13, updateTime=2026-12-10T16:47:21.765800800)) 耗时13ms
+2026-12-10 16:47:21 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:21 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:21 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:23 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:23 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:23 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:25 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:25 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:25 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:47:26 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:26 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-10 16:47:26 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=7, name=紫葡萄乌龙, status=0, price=13.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-10T16:47:26.526911700)) 耗时7ms
+2026-12-10 16:47:26 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:26 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:26 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 16:47:27 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:27 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:27 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:47:28 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:28 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-10 16:47:28 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=6, name=红豆奶茶, status=0, price=8.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-10T16:47:28.701785200)) 耗时18ms
+2026-12-10 16:47:28 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:28 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:28 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:29 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:29 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:29 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:33 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:33 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.DishController-修改菜品请求
+2026-12-10 16:47:33 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:updateDish(dish=Dish(id=5, name=野果奶茶, status=0, price=8.0, createTime=2026-11-26T10:32:37, updateTime=2026-12-10T16:47:33.739461)) 耗时11ms
+2026-12-10 16:47:33 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:33 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:33 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:47:35 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:35 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:35 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:47:36 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:36 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:47:36 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=10, start=20)) 耗时0ms
+2026-12-10 16:47:38 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:38 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:38 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:47:40 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:40 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:40 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=5, start=0)) 耗时4ms
+2026-12-10 16:47:42 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:42 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:42 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时5ms
+2026-12-10 16:47:45 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:45 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:47:45 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=12, name=？？, status=0, price=0.0, createTime=2026-12-10T16:39:55, updateTime=2026-12-10T16:47:45.622920400)) 耗时10ms
+2026-12-10 16:47:45 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:45 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:45 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时1ms
+2026-12-10 16:47:46 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:46 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:46 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时4ms
+2026-12-10 16:47:51 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:51 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-新增套餐请求
+2026-12-10 16:47:51 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:addSetmeal(setmeal=Setmeal(id=-1, name=13, status=1, price=0.0, createTime=2026-12-10T16:47:51.147803100, updateTime=2026-12-10T16:47:51.147803100)) 耗时14ms
+2026-12-10 16:47:51 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:51 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:51 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时1ms
+2026-12-10 16:47:53 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:53 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:53 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时0ms
+2026-12-10 16:47:56 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:56 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-删除套餐请求
+2026-12-10 16:47:56 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:deleteSetmeal(id=12) 耗时12ms
+2026-12-10 16:47:56 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:47:56 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:47:56 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时6ms
+2026-12-10 16:48:00 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:00 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:48:00 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=13, name=13, status=1, price=4.0, createTime=2026-12-10T16:47:51, updateTime=2026-12-10T16:48:00.329404300)) 耗时12ms
+2026-12-10 16:48:00 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:00 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:00 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时6ms
+2026-12-10 16:48:04 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:04 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:48:04 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=13, name=13, status=0, price=4.0, createTime=2026-12-10T16:47:51, updateTime=2026-12-10T16:48:04.367817300)) 耗时83ms
+2026-12-10 16:48:04 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:04 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:04 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时2ms
+2026-12-10 16:48:07 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:07 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:48:07 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=13, name=131, status=0, price=4.0, createTime=2026-12-10T16:47:51, updateTime=2026-12-10T16:48:07.470699)) 耗时107ms
+2026-12-10 16:48:07 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:07 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:07 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时3ms
+2026-12-10 16:48:14 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:14 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-修改套餐请求
+2026-12-10 16:48:14 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:updateSetmeal(setmeal=Setmeal(id=13, name=测试套餐1, status=0, price=4.0, createTime=2026-12-10T16:47:51, updateTime=2026-12-10T16:48:07)) 耗时2ms
+2026-12-10 16:48:14 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:14 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:14 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时1ms
+2026-12-10 16:48:23 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:23 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:23 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时1ms
+2026-12-10 16:48:26 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:26 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-删除套餐请求
+2026-12-10 16:48:26 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:deleteSetmeal(id=13) 耗时12ms
+2026-12-10 16:48:26 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:26 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:26 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=3, pageSize=5, start=10)) 耗时5ms
+2026-12-10 16:48:26 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:26 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:26 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=5, start=5)) 耗时0ms
+2026-12-10 16:48:28 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:28 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:28 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:28 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:28 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=2, pageSize=10, start=10)) 耗时0ms
+2026-12-10 16:48:28 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:48:33 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:33 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:33 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=测试, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:48:35 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:35 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:35 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:48:41 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:41 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:41 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=1.0, endPrice=10.0, currentPage=1, pageSize=10, start=0)) 耗时6ms
+2026-12-10 16:48:43 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:43 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:43 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:48:50 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:50 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:50 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=10.0, endPrice=20.0, currentPage=1, pageSize=10, start=0)) 耗时7ms
+2026-12-10 16:48:51 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:51 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:51 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时0ms
+2026-12-10 16:48:57 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:57 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.SetmealController-删除套餐请求
+2026-12-10 16:48:57 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:deleteSetmeal(id=11) 耗时44ms
+2026-12-10 16:48:57 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:48:57 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:48:57 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:49:00 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:00 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:49:00 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:49:00 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:00 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-10 16:49:00 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时11ms
+2026-12-10 16:49:01 [http-nio-8080-exec-2] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:01 [http-nio-8080-exec-2] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-10 16:49:01 [http-nio-8080-exec-2] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时9ms
+2026-12-10 16:49:01 [http-nio-8080-exec-3] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:01 [http-nio-8080-exec-3] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-10 16:49:01 [http-nio-8080-exec-3] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:49:01 [http-nio-8080-exec-7] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:01 [http-nio-8080-exec-7] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:49:01 [http-nio-8080-exec-7] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:49:02 [http-nio-8080-exec-5] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:02 [http-nio-8080-exec-5] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:49:02 [http-nio-8080-exec-5] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时5ms
+2026-12-10 16:49:03 [http-nio-8080-exec-4] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:49:03 [http-nio-8080-exec-4] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:49:03 [http-nio-8080-exec-4] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:53:13 [http-nio-8080-exec-6] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:53:13 [http-nio-8080-exec-6] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:53:13 [http-nio-8080-exec-6] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时4ms
+2026-12-10 16:53:13 [http-nio-8080-exec-9] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:53:13 [http-nio-8080-exec-9] INFO  com.wudd.controller.admi.ClassifyController-查询分类列表请求
+2026-12-10 16:53:13 [http-nio-8080-exec-9] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.ClassifyController:queryClassifyList(searchInfo=ClassifySearchInfo(name=, type=0, currentPage=1, pageSize=10, start=0)) 耗时3ms
+2026-12-10 16:53:14 [http-nio-8080-exec-8] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:53:14 [http-nio-8080-exec-8] INFO  com.wudd.controller.admi.AdmiController-分页查询管理员列表请求
+2026-12-10 16:53:14 [http-nio-8080-exec-8] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.AdmiController:queryAdmiList(admiSearchInfo=AdmiSearchInfo(searchName=, pageSize=10, currentPage=1, start=0)) 耗时3ms
+2026-12-10 16:53:14 [http-nio-8080-exec-10] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:53:14 [http-nio-8080-exec-10] INFO  com.wudd.controller.admi.DishController-菜品列表查询请求
+2026-12-10 16:53:14 [http-nio-8080-exec-10] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.DishController:queryDishList(dishSearchInfo=DishSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 16:53:14 [http-nio-8080-exec-1] INFO  com.wudd.interceptor.TokenInterceptor-token校验通过
+2026-12-10 16:53:14 [http-nio-8080-exec-1] INFO  com.wudd.controller.admi.SetmealController-套餐列表查询请求
+2026-12-10 16:53:14 [http-nio-8080-exec-1] INFO  com.wudd.aspect.ControllerLogAspect-总结：com.wudd.controller.admi.SetmealController:querySetmealList(setmealSearchInfo=SetmealSearchInfo(name=, startPrice=0.0, endPrice=0.0, currentPage=1, pageSize=10, start=0)) 耗时2ms
+2026-12-10 20:49:38 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h4m37s86ms917µs900ns).
+2026-12-10 20:49:40 [SpringApplicationShutdownHook] INFO  org.springframework.boot.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-10 20:49:40 [tomcat-shutdown] INFO  org.springframework.boot.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-10 20:49:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-10 20:49:41 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.

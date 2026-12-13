@@ -1,14 +1,12 @@
 package com.wudd.service.impl;
 
-import com.wudd.exception.PasswordException;
-import com.wudd.exception.UsernameException;
+import com.wudd.exception.normal.*;
 import com.wudd.mapper.AdmiMapper;
 import com.wudd.service.AdmiService;
 import com.wudd.util.JwtUtils;
 import dto.AdmiSearchInfo;
-import dto.AdmiSearchResult;
+import dto.CommonSearchResult;
 import dto.LoginInfo;
-import dto.Result;
 import entity.Admi;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -20,7 +18,7 @@ public class AdmiServiceImpl implements AdmiService {
     private AdmiMapper admiMapper;
 
     @Override
-    public Result login(LoginInfo loginInfo) {
+    public LoginInfo login(LoginInfo loginInfo) {
         // 通过用户名查询管理员账户
         Admi admi = admiMapper.queryByUsername(loginInfo.getUsername());
         if(admi == null){
@@ -29,8 +27,9 @@ public class AdmiServiceImpl implements AdmiService {
             throw new UsernameException("该用户不存在");
         }
 
-        if(admi.getStatus() == 0){
-            return Result.error("当前账户已被禁用，请联系管理员开启",null);
+        if(admi.getStatus() == 0) {
+            // 抛出异常，进入全局异常处理器
+            throw new ForbiddenException("当前账户已被禁用，请联系管理员开启");
         }
 
         // 比较密码
@@ -38,61 +37,45 @@ public class AdmiServiceImpl implements AdmiService {
             String token = JwtUtils.generateToken(admi.getId(),admi.getName());
             loginInfo.setToken(token);
             loginInfo.setName(admi.getName());
-            return Result.success("登录成功",loginInfo);
+            return loginInfo;
         } else {
             throw new PasswordException("密码错误");
         }
     }
 
-    //@Override
-    //public Result queryAdmiList(String searchName) {
-    //    List<Admi> employeeList = admiMapper.queryAdmiList(searchName);
-    //    if(employeeList.isEmpty()){
-    //        return Result.error("暂无数据",null);
-    //    }
-    //    System.out.println(employeeList.get(0).getUpdateTime().toString());
-    //
-    //    return Result.success(employeeList);
-    //}
-
     @Override
-    public Result queryAdmiList(AdmiSearchInfo admiSearchInfo) {
+    public CommonSearchResult<Admi> queryAdmiList(AdmiSearchInfo admiSearchInfo) {
         int start = admiSearchInfo.getPageSize() * (admiSearchInfo.getCurrentPage() -1);
         admiSearchInfo.setStart(start);
 
         List<Admi> admiList = admiMapper.queryAdmiList(admiSearchInfo);
         Integer total = admiMapper.admiTotalCounts();
 
-        return Result.success(new AdmiSearchResult(admiList,total));
+        //return new AdmiSearchResult(admiList,total);
+        return new CommonSearchResult<>(admiList, total);
     }
 
     @Override
-    public Result addAdmi(Admi admi) { // name,username,phoneNumber,birthday,剩下的字段都能自己生成
+    public void addAdmi(Admi admi) { // name,username,phoneNumber,birthday,剩下的字段都能自己生成
         // 检查用户名有没有重复
         if(admiMapper.queryByUsername(admi.getUsername()) != null) {
-            return Result.error(admi.getUsername()+" 该用户名已经存在！","");
+            throw new DuplicateException("该用户名已经存在！换一个试试");
         }
 
         admiMapper.addAdmi(admi);
-
-        return Result.success("成功添加新员工！",null);
     }
 
     @Override
-    public Result deleteAdmi(Integer id) {
+    public void deleteAdmi(Integer id) {
         if(null == admiMapper.queryById(id)) {
-            return Result.error("不存在该管理员",null);
+            throw new InexistenceException("不存在该管理员");
         }
 
         admiMapper.deleteById(id);
-
-        return Result.success("已删除该员工",null);
     }
 
     @Override
-    public Result updateAdmi(Admi admi) {
+    public void updateAdmi(Admi admi) {
         admiMapper.updateAdmi(admi);
-
-        return Result.success("已保存修改",null);
     }
 }

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { addAdmiApi, deleteAdmiApi, editAdmiApi, queryAdmiList } from '@/api/admi'
+import { addAdmiApi, deleteAdmiApi, editAdmiApi, testQueryAdmiList } from '@/api/admi'
 import type { Admi} from '@/types/admi'
 import type { Result } from '@/types/common'
 import { ElMessage, ElMessageBox, type FormInstance, type TableColumnCtx } from 'element-plus'
@@ -8,9 +8,18 @@ import {ref,onMounted} from 'vue'
 // ------------ search ------------
 const searchName = ref('')
 const search = async () => {
-    const data = await queryAdmiList(searchName.value,pageSize.value,currentPage.value) // 这里应该是自动推断类型
-    total.value = data ? data.total : 0
-    admiList.value = data ? data.admiList : [] // ??是空值合并运算符如果左侧是null或undefined就返回右侧值，反之返回左侧值（三目运算符的简化版本）
+    const res = await testQueryAdmiList(searchName.value,pageSize.value,currentPage.value)
+    if(res) {
+        if(res.code) {
+            total.value = res.data.total
+            admiList.value = res.data.resultList
+        } else {
+            ElMessage.error(res.msg)
+        }
+    } else {
+        ElMessage.error("管理员列表查询异常")
+    }
+
 }
 const clear = () => {
     searchName.value = ''

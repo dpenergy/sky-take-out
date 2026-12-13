@@ -4,6 +4,7 @@ import com.wudd.service.DishService;
 import dto.DishSearchInfo;
 import dto.Result;
 import entity.Dish;
+import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -19,28 +20,34 @@ public class DishController {
     private DishService dishService;
 
     @PostMapping
+    @Operation(summary = "新增菜品")
     public Result addDish(@RequestBody Dish dish) {
         log.info("新增菜品请求");
-        return dishService.addDish(dish);
+        dishService.addDish(dish);
+        return Result.success("成功添加"+dish.getName(),null);
     }
 
     @DeleteMapping
+    @Operation(summary = "删除菜品")
     public Result deleteDish(Integer id) {
         log.info("删除菜品请求");
-        return dishService.deleteDish(id);
+        dishService.deleteDish(id);
+        return Result.success("成功删除",null);
     }
 
     @PutMapping
+    @Operation(summary = "修改菜品信息")
     public Result updateDish(@RequestBody Dish dish) {
-        System.out.println(dish);
         log.info("修改菜品请求");
-        return dishService.updateDish(dish);
+        dishService.updateDish(dish);
+        return Result.success("已保存修改",null);
     }
 
     @GetMapping
+    @Operation(summary = "查询菜品列表（分页查询）")
     public Result queryDishList(DishSearchInfo dishSearchInfo) {
         log.info("菜品列表查询请求");
-        return dishService.queryDishList(dishSearchInfo);
+        return Result.success(dishService.queryDishList(dishSearchInfo));
     }
 
 }

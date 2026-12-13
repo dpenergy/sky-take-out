@@ -2,10 +2,7 @@ package com.wudd.mapper;
 
 import dto.DishSearchInfo;
 import entity.Dish;
-import org.apache.ibatis.annotations.Delete;
-import org.apache.ibatis.annotations.Insert;
-import org.apache.ibatis.annotations.Mapper;
-import org.apache.ibatis.annotations.Select;
+import org.apache.ibatis.annotations.*;
 
 import java.util.List;
 
@@ -20,6 +17,8 @@ public interface DishMapper {
     Dish queryDishByName(String name);
 
     @Insert("insert into dish(name,price) values (#{name},#{price})")
+    // Mybatis的主键回填功能
+    @Options(useGeneratedKeys = true,keyProperty = "id")
     void addDish(Dish dish);
 
     @Select("select * from dish where id = #{id}")

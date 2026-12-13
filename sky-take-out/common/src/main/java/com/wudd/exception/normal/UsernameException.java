@@ -1,7 +1,9 @@
-package com.wudd.exception;
+package com.wudd.exception.normal;
 // 异常是纯java类，所以放到通用common模块
 
-public class UsernameException extends RuntimeException{
+import com.wudd.exception.MyNormalException;
+
+public class UsernameException extends MyNormalException {
     public UsernameException(String message){
         super(message);
     }

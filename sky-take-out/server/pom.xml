@@ -91,6 +91,13 @@
             <artifactId>spring-boot-starter-data-redis</artifactId>
         </dependency>
 
+        <!-- Spring Cache -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-cache</artifactId>
+            <!-- 如果父工程没有统一管理版本，则需指定版本，例如 3.5.11，spring boot项目中有版本管理 -->
+        </dependency>
+
 
     </dependencies>
 

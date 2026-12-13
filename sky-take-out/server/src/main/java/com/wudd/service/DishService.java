@@ -1,15 +1,15 @@
 package com.wudd.service;
 
+import dto.CommonSearchResult;
 import dto.DishSearchInfo;
-import dto.Result;
 import entity.Dish;
 
 public interface DishService {
-    Result queryDishList(DishSearchInfo dishSearchInfo);
+    CommonSearchResult<Dish> queryDishList(DishSearchInfo dishSearchInfo);
 
-    Result addDish(Dish dish);
+    Dish addDish(Dish dish);
 
-    Result deleteDish(Integer id);
+    void deleteDish(Integer id);
 
-    Result updateDish(Dish dish);
+    void updateDish(Dish dish);
 }

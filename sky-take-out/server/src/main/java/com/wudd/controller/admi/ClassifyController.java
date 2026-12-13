@@ -23,21 +23,25 @@ public class ClassifyController {
     @Operation(summary = "新增分类")
     public Result addClassify(@RequestBody Classify classify) {
         log.info("新增分类请求");
-        return classifyService.addClassify(classify);
+        classifyService.addClassify(classify);
+        return Result.success("成功添加："+classify.getName());
     }
 
     @DeleteMapping
     @Operation(summary = "删除分类")
     public Result deleteClassify(Integer id) {
         log.info("删除id={}分类请求",id);
-        return classifyService.deleteClassify(id);
+        classifyService.deleteClassify(id);
+
+        return Result.success("成功删除",null);
     }
 
     @PutMapping
     @Operation(summary = "修改分类信息")
     public Result updateClassify(@RequestBody Classify classify) {
         log.info("修改分类信息请求");
-        return classifyService.updateClassify(classify);
+        classifyService.updateClassify(classify);
+        return Result.success("已保存修改",null);
     }
 
 
@@ -45,6 +49,6 @@ public class ClassifyController {
     @Operation(summary = "查询分类列表")
     public Result queryClassifyList(ClassifySearchInfo searchInfo) {
         log.info("查询分类列表请求");
-        return classifyService.queryClassifyList(searchInfo);
+        return Result.success(classifyService.queryClassifyList(searchInfo));
     }
 }

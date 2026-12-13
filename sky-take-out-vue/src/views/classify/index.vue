@@ -20,7 +20,7 @@ const search = async () => {
     if(res) {
         if(res.code) {
             total.value = res.data.total
-            classifyList.value = res.data.classifyList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
+            classifyList.value = res.data.resultList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
         } else {
             ElMessage.error(res.msg)
         }

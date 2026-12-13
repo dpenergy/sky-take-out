@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {ref,onMounted} from 'vue'
 import type { Dish, DishSearchInfo } from '@/types/dish'
-import {type TableColumnCtx , type FormInstance, ElMessage} from 'element-plus'
+import {type TableColumnCtx , type FormInstance, ElMessage,ElMessageBox} from 'element-plus'
 import { addDishApi, deleteDishApi, editDishApi, queryDishListApi } from '@/api/dish'
 import type { Result } from '@/types/common'
 
@@ -23,7 +23,7 @@ const search = async () => {
     if(res) {
         if(res.code) {
             total.value = res.data.total
-            dishList.value = res.data.dishList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
+            dishList.value = res.data.resultList // any类型的变量既可以赋值给任意类型的变量，也接受任意类型的变量
         } else {
             ElMessage.error(res.msg)
         }
@@ -66,14 +66,27 @@ const edit = (dish:Dish) => {
 }
 const change = async (dish:Dish) => {
     theDish.value = JSON.parse(JSON.stringify(dish))
-    dish.status = dish.status ? 0 : 1
+    theDish.value.status = dish.status ? 0 : 1
     const res = await editDishApi(theDish.value)
     handleResult(res,'菜品状态修改按钮异常，请联系管理员')
+    search()
 }
 const deleteDish = async (id:number) => {
-    const res = await deleteDishApi(id)
-    handleResult(res,'删除菜品操作异常')
-    search()
+    ElMessageBox.confirm(
+    '您确删除'+theDish.value.name+'吗?',
+    '提示',
+    {
+      confirmButtonText: '确定',
+      cancelButtonText: '取消',
+      type: 'primary',
+    }
+  )
+    .then(async () => {
+         const res = await deleteDishApi(id)
+        handleResult(res,'删除菜品操作异常')
+        search()
+    })
+   
     showDialog.value = false
 }
 
